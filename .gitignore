@@ -1,0 +1,18 @@
+# dein.vim のキャッシュとプラグイン
+dein/.cache/
+dein/repos/
+dein/state_vim.vim
+dein/.dein/
+
+# Vim の履歴・一時ファイル
+.netrwhist
+*.swp
+*.swo
+*~
+
+# カラースキームの一時ファイル
+colors/tmp/
+
+# OS 固有
+.DS_Store
+Thumbs.db
